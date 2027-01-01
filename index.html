@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy 30th The Most Cherished!</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="opening"><button class="btn">Open Your Gift ♡</button></div>
+<div id="sky"></div>
+<div id="decor"></div>
+
+<main id="home" class="page active">
+  <h1>Happy 30th<br>The Most Cherished!</h1>
+  <p class="sub">A little surprise, made with all my heart, just for you.</p>
+  <section class="gift">
+    <span class="ribbon">🎀</span>
+    <p>Put our picture back together. Drag a piece onto another, or tap two pieces to swap them.</p>
+    <div id="puzzle"></div>
+    <div class="bar"><i id="fill"></i></div>
+    <p id="progress" aria-live="polite"></p>
+    <p id="done">You put every little piece back together. Just like the happiness you bring into my life. ♡</p>
+    <button id="go" class="btn" disabled>Continue to Your Surprise ♡</button>
+    <button id="shuffle" class="link">Shuffle again</button>
+  </section>
+</main>
+
+<main id="surprise" class="page">
+  <nav><a href="#letter">Letter</a><a href="#final">Finale</a><button id="back">Puzzle</button></nav>
+  <section id="letter">
+    <h2>A letter for you</h2>
+    <button id="envelope" aria-label="Open the letter"><span class="flap"></span><span class="seal">🌻</span><span class="hint">Tap to open</span></button>
+    <article id="paper"></article>
+  </section>
+  <section id="final">
+    <div id="bloom"></div>
+    <p class="finale">To the most cherished person, may your life always bloom as beautifully as a sunflower.</p>
+  </section>
+</main>
+
+<div id="music">
+  <button id="play" class="btn">Play Our Song ♡</button>
+  <input id="volume" type="range" min="0" max="1" step="0.05" value="0.6" aria-label="Volume">
+</div>
+<audio id="song" autoplay loop preload="auto"></audio>
+<div id="veil" aria-hidden="true"></div>
+
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
